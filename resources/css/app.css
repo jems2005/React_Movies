@@ -1,0 +1,25 @@
+/* Import custom styles */
+
+@import './Navbar.css';
+@import './Home.css';
+@import './MovieCard.css';
+@import './Favorites.css';
+
+/* Base styles */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background-color: #141414;
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+#app {
+    min-height: 100vh;
+}
